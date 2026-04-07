@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Voice assets (large files / IP — link to originals instead)
+assets/*.wav
+assets/*.pth
+assets/*.mp3
+
+# Runtime
+logs/
+*.pid
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
